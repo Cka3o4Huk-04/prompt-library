@@ -1,0 +1,14 @@
+# Тест-кейс 2: High-load сервис заказов
+name: "High-load сервис заказов"
+input:
+  service_name: "Order Service"
+  entities: ["Order", "Payment", "User"]
+  rps: 5000
+  language_framework: "Go + gRPC"
+  database_type: "PostgreSQL + Redis + ClickHouse"
+expected_output_contains:
+  - "gRPC endpoints"
+  - "кеширование"
+  - "шардирование"
+  - "connection pool"
+  - "circuit breaker"

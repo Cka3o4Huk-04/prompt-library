@@ -1,0 +1,14 @@
+# Тест-кейс 3: Batch-аналитика
+name: "Batch-аналитика"
+input:
+  service_name: "Analytics Service"
+  entities: ["Event", "Metric", "Report"]
+  rps: "offline (batch)"
+  language_framework: "Java + Spring Boot"
+  database_type: "TimescaleDB / InfluxDB"
+expected_output_contains:
+  - "планировщик"
+  - "Scheduler"
+  - "timeseries"
+  - "не требует real-time"
+  - "batch processing"

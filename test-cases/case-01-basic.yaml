@@ -1,0 +1,8 @@
+{{Команда}} = "бэкенд-команда из 3 человек"
+{{Название системы}} = "корпоративный нотификационный сервис"
+{{ключевое требование}} = "асинхронная доставка и гарантия обработки"
+{{service_name}} = "Notification Service"
+{{entities}} = "Notification, Template, Recipient"
+{{rps}} = "500"
+{{language_framework}} = "Python + FastAPI"
+{{database_type}} = "PostgreSQL + Redis (для очередей)"
